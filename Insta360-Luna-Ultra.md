@@ -4,13 +4,16 @@
 
 ### Gimbal Mode
 
-Roll Lock 
-`For daily vlogs`
-Roll and Tilt Lock 
-`Keeps frame level and tilt fixed`
-FPV
-FPV-V
-`handle movement in all directions`
+> Roll Lock <br>
+> `For daily vlogs`
+
+> Roll and Tilt Lock <br>
+> `Keeps frame level and tilt fixed` `Food Photography` `Lower scene`
+
+> FPV <br>
+
+> FPV-V <br>
+> `handle movement in all directions`
 
 ### Video Mode
 
