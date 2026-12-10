@@ -1,6 +1,13 @@
 # Insta 360 Luna Ultra
 ---
 
+❓Dolby Vision
+❓External Mic usage
+❓External Mic image color
+❓Panorama
+❓360 degree video
+
+
 Tips
 Lock whitebalance 5400 to 5600
 
