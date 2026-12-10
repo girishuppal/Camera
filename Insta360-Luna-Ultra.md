@@ -1,6 +1,10 @@
 # Insta 360 Luna Ultra
 ---
 
+Tips
+Lock whitebalance 5400 to 5600
+
+
 ### Gimbal Mode
 
 > Roll Lock <br>
@@ -20,10 +24,55 @@
 > `Tree shot`
 
 
+### Video Reesolution
+XX
+
+### Image Resolution
+XX
+
+
+### Mode
+Time Lapse
+Slow mo
+Video
+Photo
+Concert
+
+### ILog
+
+
+### Filters
+ND64 `Bright sunlight`
+ND32
+ND16
+ND8
+ND2-32 5 Stop flexible light control and motion blur
+Black Diffusion 1/4 - Cinematic bloom and skin softening
+CPL Glare reduction
 
 ### Video Mode
 
+1080p | | | | |
+4K | 24| | | | |
+8K | | |
+
 ### Picture Mode
 
-
 ### Leica Profile
+
+Custom Presets
+Leica Natural
+Leica Vivid
+Leica Chrome
+Pos Film
+Neg Film
+CC Film
+NC Film
+Fresh
+Cinematic
+
+
+
+
+
+
