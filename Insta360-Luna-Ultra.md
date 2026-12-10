@@ -14,7 +14,12 @@
 > `Move along with the handle`
 
 > FPV-V <br>
-> `handle movement in all directions`
+> `handle movement in all directions` `camera perpendicular to handle`
+
+#### Creative Shot
+> Barrel Roll
+> `Tree shot`
+
 
 ### Video Mode
 
