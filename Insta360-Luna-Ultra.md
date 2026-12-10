@@ -11,6 +11,7 @@
 > `Keeps frame level and tilt fixed` `Food Photography` `Lower scene`
 
 > FPV <br>
+> `Move along with the handle`
 
 > FPV-V <br>
 > `handle movement in all directions`
