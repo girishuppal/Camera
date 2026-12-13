@@ -1,6 +1,8 @@
 # Basics
 
 
+
+
 ### Checklist Before starting the shoot 
 ---
 - [ ] Check Date Time

@@ -20,7 +20,9 @@
 - Record 15 second video
 - Video Looping
 - Voice control
-- Time Lapse
+- Time Warp Video
+- Time Lapse Video
+- Time Lapse Photo
 - Hyper Lapse
 - Night Lapse
 - GoPro Color or Flat Color
@@ -34,7 +36,7 @@ Time lapse
 - Hypersmooth stabilization
 - Live Streaming
 - Time warp
-- Water proff 10m (33 ft)
+- Water proof 10m (33 ft)
 
 ### Image Resolution
 

@@ -1,18 +1,31 @@
 # Insta 360 Luna Ultra
+
+
+### Lens
 ---
+> `20mm` `Main Lens` `f/1.8` `1X` `2X`<br> 
+> `60mm` `Telephoto Lens` `f/2.0` `3X` `6X` `12X` `15X`
 
-❓Dolby Vision
-❓External Mic usage
-❓External Mic image color
-❓Panorama
-❓360 degree video
-
-
-Tips
+### Tips
+---
 Lock whitebalance 5400 to 5600
 
+### Leica Profile
+---
+
+- Custom Presets
+- Leica Natural
+- Leica Vivid
+- Leica Chrome
+- Pos Film
+- Neg Film
+- CC Film
+- NC Film
+- Fresh
+- Cinematic
 
 ### Gimbal Mode
+---
 
 > Roll Lock <br>
 > `For daily vlogs`
@@ -65,18 +78,7 @@ CPL Glare reduction
 
 ### Picture Mode
 
-### Leica Profile
 
-Custom Presets
-Leica Natural
-Leica Vivid
-Leica Chrome
-Pos Film
-Neg Film
-CC Film
-NC Film
-Fresh
-Cinematic
 
 
 
