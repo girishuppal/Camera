@@ -1,5 +1,23 @@
 # Insta 360 Luna Ultra
 
+### Shooting Configurations
+---
+#### Exposure
+#### White Balance
+#### ISO
+#### Focus Mode
+- AF-C `For moving subjects`
+- AF-S `For still objects`
+
+### Pre-flight configurations
+---
+
+#### Set Shortcut button
+- Left Click
+- Left Double Click
+- Right Click
+- Right Double Click
+
 
 ### Lens
 ---
