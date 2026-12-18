@@ -8,6 +8,9 @@ LUT is Lookup table.
 A LUT is a file—commonly saved as a .cube file, that tells your video editing software how to map existing color values in your footage to new ones
 
 
+Rule of Third
+---
+
 Parallax Shot
 ---
 
