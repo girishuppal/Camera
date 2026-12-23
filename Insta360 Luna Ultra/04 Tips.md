@@ -4,10 +4,19 @@
 💡AI Auto focus tracking <br>
 `Walk parallel to the subject` `Walk towards the subject`
 
+💡Set Audio <br>
+`Auto Wind Noise Reduction - windy area` `Voice enhancement - when recording in a room`
 
-Press Joystick once to enable auto tracking
+💡Audio Channel Settings <br>
+`Jut you talking to yourself - Mono` `surrounding or directional sounds - Stereo`
 
-Press Joystick three times to rotate camera 180 degree
+💡Auto tracking Set <br>
+`Press Joystick once to enable auto tracking`
+
+💡Rotate Camera <br>
+`Press Joystick three times to rotate camera 180 degree`
+
+***********
 
 ### Must Do - Tips
 💡If ILog is turned on then set Color recovery
