@@ -1,4 +1,8 @@
-# Insta 360 Luna Ultra
+# Help
+
+`Set Auto Tracking` <br>
+Hit Joystick once and lock on to subject
+
 
 
 ### Pre-flight configurations
@@ -16,38 +20,16 @@
 #### White Balance
 #### ISO
 
-
-
-
-
-
-
-
-
-
-
-
 ### Video Reesolution
 XX
 
 ### Image Resolution
 XX
 
-
-
-
 ### ILog
 
 
-
-
-
-
 ### Picture Mode
-
-
-
-
 
 
 
