@@ -4,9 +4,12 @@
 - [ ] Photo
   - [ ] Ultra photo - enable beauty mode
   - [ ] Macro shot
+  - [ ] Panorama Photo
 - [ ] Video
   - [ ] product close up
+  - [ ] 360 degree video
   - [x] Video filter - Leica profile
+  - [ ] Dolby Vision
 - [ ] Sound
   - [ ] voice enhancement audio
   - [ ] connect wireless mic
@@ -15,28 +18,23 @@
   - [ ] Mic Graphic display
   - [ ] External Mic image color
   - [ ] Voice commands to turn different modes
-
 - [ ] Filters
   - [ ] blackmist | ND
-- [ ] Ai live mode - example explosion
-
-- [ ] dolby vision
-
-- [ ] share color profile mode
-- [ ] Wide angle lens
-- [ ] Slow mo
-- [ ] Concert mode - stage mode
 - [ ] App
   - [ ] Shoot in DLog
   - [ ] Edit Dlog image
   - [ ] Apply shooting profile while using D-Log
 - [ ] Drone Shot
-  - [ ] Shoot using rod
+  - [ ] Shoot using rod  
+- [ ] Others
+- [ ] Ai live mode - example explosion
+- [ ] share color profile mode
+- [ ] Wide angle lens
+- [ ] Slow mo
+- [ ] Concert mode - stage mode
 - [ ] Face Priority vs Matrix
 - [ ] Use hardware - Wide Lens Adapter
-- [ ] Dolby Vision
-- [ ] Panorama
-- [ ] 360 degree video
+
 - [ ] Leica Profiles
 - [ ] Use I-Log
 - [ ] Record 15 sec clip of all different video resolution
