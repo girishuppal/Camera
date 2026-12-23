@@ -43,6 +43,15 @@
 - [ ] Gimball Lock (use shortcut)
 - [ ] Deep Tracking
 - [ ] Parallax shots (Gimball Lock + Deep track)
+- [ ] Low Angle shot (Low ground glide)
+- [ ] Shoot slow motion ( `4K 120 fps` `1080p 240 fps` )
+- [ ] Drone Shot
+- [ ] Shot with remote wireles audui
+- [ ] Shot with wireless audio
+- [ ] Cineamtic Footage
+- [ ] Try Drone like Footage with telescopic handle
+- [ ] Barrel Roll Video
+- [ ] Telephoto macro
 
 ## GoPro Hero 7
 - [ ] Time lapse

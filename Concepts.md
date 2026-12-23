@@ -33,3 +33,7 @@ Bokeh is the aesthetic quality of the blur in out-of-focus parts of a photograph
 
 RAW Files
 ---
+
+Black Mist Filter
+Its a type of diffusion filter. It scatters light before it hits camra sensor giving sharp digital photo and video a softer more cinematic glow around highlights
+`Street lamps` `signs` `sun` `flatters skin`
