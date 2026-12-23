@@ -6,13 +6,15 @@
   - [ ] Macro shot
 - [ ] Video
   - [ ] product close up
+  - [x] Video filter - Leica profile
 - [ ] Sound
   - [ ] voice enhancement audio
   - [ ] connect wireless mic
   - [ ] rebrand mic
   - [ ] External Mic usage
-- [ ] Mic Graphic display
-- [ ] External Mic image color
+  - [ ] Mic Graphic display
+  - [ ] External Mic image color
+  - [ ] Voice commands to turn different modes
 
 - [ ] Filters
   - [ ] blackmist | ND
